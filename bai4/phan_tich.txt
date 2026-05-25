@@ -1,0 +1,27 @@
+
+## 1. Môi trường Dev
+
+Mục đích:
+- Hỗ trợ lập trình viên debug nhanh
+- Quan sát log trực tiếp trên console
+- Dễ kiểm tra lỗi khi chạy ứng dụng
+
+Đặc điểm:
+- Dùng ConsoleAppender
+- Log hiển thị ngay trên terminal
+- Không cần lưu file lâu dài
+
+
+## 2. Môi trường Prod
+
+Mục đích:
+- Lưu log để kiểm tra lỗi thực tế
+- Theo dõi hệ thống lâu dài
+- Phục vụ audit và monitoring
+
+Đặc điểm:
+- Dùng RollingFileAppender
+- Log được ghi ra file
+- Có cơ chế xoay vòng log
+- Giới hạn dung lượng để tránh đầy ổ cứng
+- Tự động tách log theo ngày hoặc kích thước file
